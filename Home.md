@@ -14,10 +14,10 @@ This package automatically analyzes complex ERP and source localized EEG experim
 
 # Formatting Data
 
-# Scalp Based Analysis
+# Scalp Analysis
 
 
-# Source Based Analysis
+# Source Analysis
 
 
 # Package Structure
