@@ -29,3 +29,32 @@ This package automatically analyzes complex ERP and source localized EEG experim
 * [DataAnalysis/](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts/DataAnalysis) - Contains class object code and dependent functions. 
 
 * [main/](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts/main) - Contains scripts to run different analysis. 
+
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
+
+## 📖 Citation
+
+If you use this work, please cite:
+
+> Nan, J., et al. (2025). *Climate trauma from wildfire exposure impacts cognitive decision-making*. Scientific Reports.  
+> [https://doi.org/10.1038/s41598-025-94672-0](https://doi.org/10.1038/s41598-025-94672-0)
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{nan2025,
+  author    = {Nan, Jason and others},
+  title     = {Title of the paper},
+  journal   = {Scientific Reports},
+  year      = {2025},
+  volume    = {},
+  number    = {},
+  pages     = {},
+  doi       = {10.1038/s41598-025-94672-0}
+}
+
+
+
