@@ -12,7 +12,19 @@ This package automatically analyzes complex ERP and source localized EEG experim
 6. Follow [runERSP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runERSP.m) to generate ERSP plots. 
 7. Follow [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runSource.m) for source localized EEG pipeline. 
 
-# Formatting Data
+# Formatting Input Object and Analysis Parameters
+
+* [Formatting Project metadata](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Formatting-Input-Object-and-Analysis-Parameters#formatting-project-metadata)
+
+* [Formatting EEG Data](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Formatting-Input-Object-and-Analysis-Parameters#formatting-eeg-data)
+
+* [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Formatting-Input-Object-and-Analysis-Parameters#example)
+
+# User Defined Analysis Parameters
+
+* [🛠️ Analysis Configuration: Required and Optional Definitions](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-User-Defined-Analysis-Parameters#%EF%B8%8F-analysis-configuration-required-and-optional-definitions)
+
+* [Configuring Analysis (cfg Struct)](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-User-Defined-Analysis-Parameters#configuring-analysis-cfg-struct)
 
 # Scalp Analysis
 
@@ -22,13 +34,13 @@ This package automatically analyzes complex ERP and source localized EEG experim
 
 # Package Structure
 
-[/samplePlots](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/samplePlots) - Sample data and plots generated with this package. Output of [runERSP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runERSP.m) and [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runSource.m)
+📁[/samplePlots](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/samplePlots) - Sample data and plots generated with this package. Output of [runERSP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runERSP.m) and [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runSource.m)
 
-[/scripts](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts) - Contains all the code
+📂[/scripts](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts) - Contains all the code
 
-* [DataAnalysis/](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts/DataAnalysis) - Contains class object code and dependent functions. 
+* 📁[DataAnalysis/](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts/DataAnalysis) - Contains class object code and dependent functions. 
 
-* [main/](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts/main) - Contains scripts to run different analysis. 
+* 📁[main/](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts/main) - Contains scripts to run different analysis. 
 
 ## 📄 License
 
