@@ -2,6 +2,17 @@
 
 This package automatically analyzes complex ERP and source localized EEG experiment structures after preprocessing with [EEGLAB](https://sccn.ucsd.edu/eeglab/). Source localized EEG is calculated with [dsi](https://github.com/aojeda/dsi/). 
 
+# Two scripts to do it all. 
+## Scalp Based Analysis
+
+Solarized dark             |  Solarized Ocean
+:-------------------------:|:-------------------------:
+![](https://...Dark.png)  |  ![](https://...Ocean.png)
+
+
+
+
+
 # Install 
 
 1. [Download](https://github.com/jasonnan2/Automated-Analysis-of-EEG/archive/refs/heads/main.zip)
