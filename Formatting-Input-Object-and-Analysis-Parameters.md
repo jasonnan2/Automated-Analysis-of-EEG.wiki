@@ -4,7 +4,7 @@ Your input should follow a specific structure using a MATLAB struct called `proj
 
 ---
 
-### `project.info`: Metadata & Global Settings
+#### Project Metadata: `project.info`
 
 | **Field**             | **Description** |
 |-----------------------|-----------------|
@@ -15,15 +15,13 @@ Your input should follow a specific structure using a MATLAB struct called `proj
 | `variables`           | Cell array of variable names. **Must match** the field names used within each group. <br>_Example:_ `{'var1', 'var2'}` |
 | `chanlocs`            | EEGLAB channel location structure (for scalp data). |
 | `roi`                 | ROI structure or cell array (for source data, e.g., from BSBL or Brainstorm). |
-
-
-
 ---
 # Formatting EEG Data
 
-### `project.scalpData` / `project.sourceData`: Group-Level Data
-
 Each group (e.g., `Group1`, `Group2`) is a field under `project.scalpData` or `project.sourceData`. The structure inside each group should follow the layout below:
+
+---
+#### Group-Level Data - `project.scalpData` / `project.sourceData`: 
 
 | **Field**                       | **Description** |
 |---------------------------------|-----------------|
@@ -33,20 +31,37 @@ Each group (e.g., `Group1`, `Group2`) is a field under `project.scalpData` or `p
 > For `scalpData`, the second dimension of the data corresponds to EEG channels.  
 > For `sourceData`, the second dimension corresponds to ROIs.
 
-## Example
+# Example
 
 ```matlab
-project.scalpData.Group1.var1         % [F × C × T × N]
-project.scalpData.Group1.var2         % [F × C × T × N]
-project.scalpData.Group1.subList      % {'sub1','sub2',...}
 
-project.scalpData.Group2.var1         % [F × C × T × N]
-project.scalpData.Group2.var2         % [F × C × T × N]
-project.scalpData.Group2.subList      % {'sub1','sub2',...}
+% ---------------------
+% Project Metadata
+% ---------------------
+project.info.freq_list          = {'theta', 'alpha', 'beta', 'broadband'};
+project.info.timeAxis           = -500:4:1496;
+project.info.groupNames         = {'Group1','Group2','Group3'};
+project.info.variables          = {'NeuralVarName'};
+project.info.chanlocs           = chanlocs;
+project.info.roi                = roi;
+project.info.experimentalDesign = 'twoSample';
 
-project.sourceData.Group1.var1        % [F × R × T × N], where R = number of ROIs
-project.sourceData.Group1.subList     % {'sub1','sub2',...}
-...
+% ---------------------
+% EEG Data (Scalp)
+% ---------------------
+project.scalpData.Group1.var1     = Group1Var1EEG;     % [F × C × T × N]
+project.scalpData.Group1.var2     = Group1Var2EEG;     % [F × C × T × N]
+project.scalpData.Group1.subList  = Group1subList;     % {'sub1','sub2',...}
+
+project.scalpData.Group2.var1     = Group2Var1EEG;     % [F × C × T × N]
+project.scalpData.Group2.var2     = Group2Var2EEG;     % [F × C × T × N]
+project.scalpData.Group2.subList  = Group2subList;     % {'sub1','sub2',...}
+
+% ---------------------
+% Source Localized Data
+% ---------------------
+project.sourceData.Group1.var1    = Group1Var1SRC;     % [F × R × T × N], where R = number of ROIs
+project.sourceData.Group1.subList = Group1subList;     % {'sub1','sub2',...}
 
 
 
