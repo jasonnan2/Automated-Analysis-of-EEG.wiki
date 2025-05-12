@@ -54,14 +54,6 @@ This package automatically analyzes complex ERP and source localized EEG experim
   </tr>
 </table>
 
-
-
-
-
-
-
-
-
 # Install 
 
 1. [Download](https://github.com/jasonnan2/Automated-Analysis-of-EEG/archive/refs/heads/main.zip)
@@ -72,43 +64,46 @@ This package automatically analyzes complex ERP and source localized EEG experim
 6. Follow [runERSP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runERSP.m) to generate ERSP plots. 
 7. Follow [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runSource.m) for source localized EEG pipeline. 
 
-# Formatting Input Object and Analysis Parameters
+# [Formatting Input Object and Analysis Parameters](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/1.-Formatting-Input-Object-and-Analysis-Parameters)
 
 Your input should follow a specific structure using a MATLAB struct called project. Below is a guide to each required field and how to populate it. [Sample Script](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/makeSampleData.m)
 
-* [Formatting Project metadata](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Formatting-Input-Object-and-Analysis-Parameters#formatting-project-metadata)
+* [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/1.-Formatting-Input-Object-and-Analysis-Parameters#example)
 
-* [Formatting EEG Data](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Formatting-Input-Object-and-Analysis-Parameters#formatting-eeg-data)
+* [Project Metadata](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/1.-Formatting-Input-Object-and-Analysis-Parameters#project-metadata)
 
-* [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Formatting-Input-Object-and-Analysis-Parameters#example)
+* [Formatting EEG Data](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/1.-Formatting-Input-Object-and-Analysis-Parameters#formatting-eeg-data)
 
-# User Defined Analysis Parameters
+# [Analysis Configuration: Required and Optional Definitions](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Analysis-Configuration:-Required-and-Optional-Definitions)
 
 To run an analysis, you must define a few required parameters, including time windows of interest (timeRange) and the baseline period (baselineTime). Additional optional settings can be customized through the cfg struct to control how the analyses are run and plotted.
 
-* [🛠️ Analysis Configuration: Required and Optional Definitions](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-User-Defined-Analysis-Parameters#%EF%B8%8F-analysis-configuration-required-and-optional-definitions)
+* [Example: Defining Required Fields](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Analysis-Configuration:-Required-and-Optional-Definitions#example-defining-required-fields)
 
-* [Configuring Analysis (cfg Struct)](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-User-Defined-Analysis-Parameters#configuring-analysis-cfg-struct)
+* [Example: Optional Config Definition](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Analysis-Configuration:-Required-and-Optional-Definitions#example-optional-config-definition)
 
-# Scalp‐Based EEG Function Reference
+* [Required Parameters Reference](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Analysis-Configuration:-Required-and-Optional-Definitions#required-parameters)
+
+* [Configuring Analysis (cfg Struct) Reference](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Analysis-Configuration:-Required-and-Optional-Definitions#configuring-analysis-cfg-struct)
+
+# [🧠 Scalp‐Based EEG Function Reference](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference)
 
 This page outlines the standard analysis workflow using the ScalpObject class to process, analyze, and visualize scalp-level EEG data. Reference script is [runERP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runERP.m).
 
-* [📚 Initial Set Up and Processing](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#-initial-set-up-and-processing)
+* [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#example)
 
-* [Main Analysis Section](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#main-analysis-section)
+* [📚 Initial Set Up and Processing](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#-initial-set-up-and-processing)
 
-* [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#example)
+* [Main Analysis Functions](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#main-analysis-functions)
 
-# Source‐Based Analysis Reference
+# [Source‐Based Analysis Reference](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference)
 
 This section outlines the standard analysis workflow using the SourceObject class to process, analyze, and visualize source localized EEG data. Reference script is [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runSource.m)
+* [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#example)
 
-* [📚 Initial Set Up and Processing](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/5.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#-initial-set-up-and-processing)
+* [📚 Initial Set Up and Processing](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#-initial-set-up-and-processing)
 
-* [Main Analysis Section](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/5.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#main-analysis-section)
-
-* [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/5.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#example)
+* [Main Analysis Section](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#main-analysis-section)
 
 # Package Structure
 
