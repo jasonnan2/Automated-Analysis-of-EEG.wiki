@@ -14,7 +14,7 @@ Your input should follow a specific structure using a MATLAB struct called `proj
 | `groupNames`          | Cell array of strings naming each group. **Must match** the field names in `scalpData` or `sourceData`. <br>_Example:_ `{'Group1', 'Group2'}` |
 | `variables`           | Cell array of variable names. **Must match** the field names used within each group. <br>_Example:_ `{'var1', 'var2'}` |
 | `chanlocs`            | EEGLAB channel location structure (for scalp data). |
-| `roi`                 | ROI structure or cell array (for source data, e.g., from BSBL or Brainstorm). |
+| `roi`                 | Cell array of ROI names (for source data, e.g., from BSBL or Brainstorm). |
 ---
 # Formatting EEG Data
 
