@@ -3,11 +3,60 @@
 This package automatically analyzes complex ERP and source localized EEG experiment structures after preprocessing with [EEGLAB](https://sccn.ucsd.edu/eeglab/). Source localized EEG is calculated with [dsi](https://github.com/aojeda/dsi/). 
 
 # Two scripts to do it all. 
-## Scalp Based Analysis
+## 1. [Scalp Based Analysis](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference) with [runERP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runERP.m)
 
-Solarized dark             |  Solarized Ocean
-:-------------------------:|:-------------------------:
-![](https://...Dark.png)  |  ![](https://...Ocean.png)
+<table>
+  <tr>
+    <th colspan="2" style="text-align:center">Scalp Topoplot</th>
+  </tr>
+  <tr>
+    <td colspan="2" style="text-align:center">
+      <img src="https://raw.githubusercontent.com/jasonnan2/Automated-Analysis-of-EEG/main/samplePlots/scalpTopo.jpg" alt="Scalp Topoplot" width="607" height="160">
+    </td>
+  </tr>
+  <tr>
+    <th>Overlaid ERP</th>
+    <th>Grouped Bar Plots</th>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/jasonnan2/Automated-Analysis-of-EEG/main/samplePlots/scalpERP.jpg" alt="ERP" width="298" height="231">
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/jasonnan2/Automated-Analysis-of-EEG/main/samplePlots/scalpBar.jpg" alt="Bar Plot" width="298" height="231">
+    </td>
+  </tr>
+</table>
+
+
+## 1. [Source Localized Analysis](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference) with [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runSource.m)
+
+<table>
+  <tr>
+    <th style="text-align:center;">Brain Map</th>
+    <th style="text-align:center;">Network Differences</th>
+  </tr>
+  <tr>
+    <td rowspan="3" style="text-align:center;">
+      <img src="https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/samplePlots/roiBrainMap.jpg" alt="Alt Text" width="481.8 " height="616 ">
+    </td>
+    <td style="text-align:center;">
+      <img src="https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/samplePlots/networkDifferences.jpg" alt="Alt Text" width="485.6" height="284 ">
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align:center;">Network Connectivity</th>
+  </tr>
+  <tr>
+    <td style="text-align:center;">
+      <img src="https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/samplePlots/networkConnectivity.jpg" alt="Alt Text" width=" 485.6" height="320 ">
+    </td>
+  </tr>
+</table>
+
+
+
+
 
 
 
