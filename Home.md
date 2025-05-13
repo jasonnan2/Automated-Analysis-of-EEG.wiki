@@ -1,6 +1,6 @@
 # Automated-Analysis-of-EEG
 
-This package automatically analyzes complex ERP and source localized EEG experiment structures after preprocessing with [EEGLAB](https://sccn.ucsd.edu/eeglab/). Source localized EEG is calculated with [dsi](https://github.com/aojeda/dsi/). 
+This package automatically analyzes complex ERP and source localized EEG experiment structures off minimally processed time series data. Integration after epoching with [EEGLAB](https://sccn.ucsd.edu/eeglab/). Source localized EEG is calculated with [dsi](https://github.com/aojeda/dsi/). 
 
 # Two scripts to do it all. 
 ## [Scalp Based Analysis](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference) with [runERP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runERP.m)
