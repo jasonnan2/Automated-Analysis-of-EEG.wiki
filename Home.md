@@ -110,7 +110,7 @@ This section outlines the standard analysis workflow using the SourceObject clas
 
 * [Apply Custom Function to Time-Series Data](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/6.-Extra-Functionality-and-Examples#apply-custom-function-to-time-series-data)
 
-*[More functionality for neural behavioral models](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/6.-Extra-Functionality-and-Examples#more-functionality-for-neural-behavioral-models)
+* [More functionality for neural behavioral models](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/6.-Extra-Functionality-and-Examples#more-functionality-for-neural-behavioral-models)
 
 # Package Structure
 
