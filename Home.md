@@ -106,6 +106,12 @@ This section outlines the standard analysis workflow using the SourceObject clas
 
 * [Main Analysis Section](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#main-analysis-section)
 
+# [Extra Functionality and Examples](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/6.-Extra-Functionality-and-Examples)
+
+* [Apply Custom Function to Time-Series Data](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/6.-Extra-Functionality-and-Examples#apply-custom-function-to-time-series-data)
+
+*[More functionality for neural behavioral models](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/6.-Extra-Functionality-and-Examples#more-functionality-for-neural-behavioral-models)
+
 # Package Structure
 
 📁[/samplePlots](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/samplePlots) - Sample data and plots generated with this package. Output of [runERSP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runERSP.m) and [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runSource.m)
@@ -124,7 +130,7 @@ This project is licensed under the MIT License. See the [LICENSE](./LICENSE) fil
 
 If you use this work, please cite:
 
-> Nan, J., et al. (2025). *Climate trauma from wildfire exposure impacts cognitive decision-making*. Scientific Reports.  
+> Nan, J., et al. (2025). *Climate trauma from wildfire exposure impacts cognitive decision-making*. Nature Scientific Reports.  
 > [https://doi.org/10.1038/s41598-025-94672-0](https://doi.org/10.1038/s41598-025-94672-0)
 
 <details>
@@ -132,9 +138,9 @@ If you use this work, please cite:
 
 ```bibtex
 @article{nan2025,
-  author    = {Nan, Jason and others},
-  title     = {Title of the paper},
-  journal   = {Scientific Reports},
+  author    = {Nan, Jason et. al},
+  title     = {Climate trauma from wildfire exposure impacts cognitive decision-making},
+  journal   = {Nature Scientific Reports},
   year      = {2025},
   volume    = {},
   number    = {},
