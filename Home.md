@@ -114,7 +114,7 @@ This section outlines the standard analysis workflow using the SourceObject clas
 
 # Package Structure
 
-📁[/samplePlots](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/samplePlots) - Sample data and plots generated with this package. Output of [runERSP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runERSP.m) and [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runSource.m)
+📁[/samplePlots](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/samplePlots) - Sample data and plots generated with this package. Output of [runERP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runERP.m) and [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/runSource.m)
 
 📂[/scripts](https://github.com/jasonnan2/Automated-Analysis-of-EEG/tree/main/scripts) - Contains all the code
 
