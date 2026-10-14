@@ -87,13 +87,13 @@ To run an analysis, you must define a few required parameters, including time wi
 
 * [Configuring Analysis (cfg Struct) Reference](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/2.-Analysis-Configuration:-Required-and-Optional-Definitions#configuring-analysis-cfg-struct)
 
-# [🧠 Scalp‐Based EEG Function Reference](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference)
+# [Scalp‐Based EEG Function Reference](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference)
 
 This page outlines the standard analysis workflow using the ScalpObject class to process, analyze, and visualize scalp-level EEG data. Reference script is [runERP.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runERP.m).
 
 * [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#example)
 
-* [📚 Initial Set Up and Processing](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#-initial-set-up-and-processing)
+* [Initial Set Up and Processing](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#-initial-set-up-and-processing)
 
 * [Main Analysis Functions](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference#main-analysis-functions)
 
@@ -102,7 +102,7 @@ This page outlines the standard analysis workflow using the ScalpObject class to
 This section outlines the standard analysis workflow using the SourceObject class to process, analyze, and visualize source localized EEG data. Reference script is [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runSource.m)
 * [Example](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#example)
 
-* [📚 Initial Set Up and Processing](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#-initial-set-up-and-processing)
+* [Initial Set Up and Processing](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#-initial-set-up-and-processing)
 
 * [Main Analysis Section](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference#main-analysis-section)
 
