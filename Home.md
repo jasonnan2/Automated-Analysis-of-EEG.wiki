@@ -4,7 +4,7 @@ This package automatically analyzes complex ERP and source localized EEG experim
 
 # Two scripts to do it all 
 
-## [Scalp Based Analysis](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-%F0%9F%A7%A0-Scalp%E2%80%90Based-EEG-Function-Reference) with [runElectrode.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runElectrode.m)
+## [Scalp Based Analysis](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/3.-Scalp%E2%80%90Based-EEG-Function-Reference) with [runElectrode.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runElectrode.m)
 
 <table>
   <tr>
