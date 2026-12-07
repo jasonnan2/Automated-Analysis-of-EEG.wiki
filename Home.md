@@ -30,7 +30,7 @@ This package automatically analyzes complex ERP and source localized EEG experim
 </table>
 
 
-## [Source Localized Analysis](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.-%F0%9F%A7%A0-Source%E2%80%90Based-Analysis-Reference) with [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runSource.m)
+## [Source Localized Analysis](https://github.com/jasonnan2/Automated-Analysis-of-EEG/wiki/4.--Source%E2%80%90Based-Analysis-Reference) with [runSource.m](https://github.com/jasonnan2/Automated-Analysis-of-EEG/blob/main/scripts/main/runSource.m)
 
 <table>
   <tr>
